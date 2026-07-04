@@ -1,0 +1,17 @@
+[001] 2026-07-04 09:00
+Change Description: Created initial task list page.
+Files Changed:
+- src/pages/TasksPage.jsx
+- src/services/taskService.js
+Line Number(s): N/A
+Summary: Added task listing UI and service call for retrieving tasks.
+Status: Completed
+
+[002] 2026-07-04 10:30
+Change Description: Added task creation API route.
+Files Changed:
+- server/routes/tasks.js
+- server/models/taskModel.js
+Line Number(s): N/A
+Summary: Added validated task creation endpoint and database insert helper.
+Status: Completed
